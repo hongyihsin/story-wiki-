@@ -1,0 +1,289 @@
+{
+ "format": "worldwiki-1",
+ "world": {
+  "autolink": true,
+  "cats": [
+   {
+    "color": "#b4233c",
+    "id": "person",
+    "name": "人物"
+   },
+   {
+    "color": "#1c7c74",
+    "id": "race",
+    "name": "種族"
+   },
+   {
+    "color": "#4d7c0f",
+    "id": "place",
+    "name": "地名"
+   },
+   {
+    "color": "#1d4ed8",
+    "id": "nation",
+    "name": "國家"
+   },
+   {
+    "color": "#a16207",
+    "id": "org",
+    "name": "組織"
+   },
+   {
+    "color": "#7e3a99",
+    "id": "item",
+    "name": "物品"
+   },
+   {
+    "color": "#475569",
+    "id": "term",
+    "name": "名詞"
+   },
+   {
+    "color": "#0e7490",
+    "id": "event",
+    "name": "事件"
+   }
+  ],
+  "desc": "這是示範資料，可以隨意修改或在「設定」裡整個刪除。",
+  "eras": [
+   {
+    "id": "emxleoey9gv1hn",
+    "name": "榮耀紀元"
+   },
+   {
+    "id": "emxleo2eltik13",
+    "name": "第一世紀"
+   },
+   {
+    "id": "emxleokil2pqdn",
+    "name": "時光紀元"
+   }
+  ],
+  "main": "person",
+  "name": "示範：霧港紀事",
+  "nameVers": [
+   {
+    "id": "vmxlfyczk9avik",
+    "name": "王"
+   }
+  ],
+  "revPairs": []
+ },
+ "entries": [
+  {
+   "aliases": [
+    "青嵐",
+    "阿嵐"
+   ],
+   "body": "自幼在[[霧港]]的鐵匠鋪長大，被[[韓老鐵]]收為徒弟。\n\n擁有半個[[潮民]]血統，能在濃霧中看清東西，因此被[[白鷺會]]盯上。",
+   "cat": "person",
+   "fields": [
+    [
+     "年齡",
+     "十七"
+    ],
+    [
+     "武器",
+     "[[潮聲刃]]"
+    ]
+   ],
+   "first": "第 1 章",
+   "img": "",
+   "imgData": "",
+   "name": "沈青嵐",
+   "names": {
+    "vmxlfyczk9avik": "阿嬸"
+   },
+   "rels": [
+    {
+     "label": "師父",
+     "rev": "~",
+     "to": "d2"
+    },
+    {
+     "label": "出身地",
+     "to": "d4"
+    },
+    {
+     "label": "種族",
+     "to": "d6"
+    },
+    {
+     "label": "宿敵",
+     "to": "d3"
+    }
+   ],
+   "sex": "",
+   "summary": "霧港出身的見習鑄劍師，主角。",
+   "tags": [
+    "cc"
+   ],
+   "te1": "",
+   "te2": "",
+   "tnote": "",
+   "ty1": null,
+   "ty2": null,
+   "id": "d1"
+  },
+  {
+   "aliases": [
+    "韓師傅"
+   ],
+   "body": "年輕時曾是[[瀾國]]的御用匠人，後來因故隱居霧港。",
+   "cat": "person",
+   "fields": [],
+   "first": "第 1 章",
+   "img": "",
+   "imgData": "",
+   "name": "韓老鐵",
+   "names": {},
+   "rels": [
+    {
+     "label": "居住地",
+     "to": "d4",
+     "when": "1000"
+    },
+    {
+     "label": "出身國",
+     "to": "d5"
+    }
+   ],
+   "sex": "",
+   "summary": "霧港最老的鑄劍師，脾氣暴躁但護短。",
+   "tags": [
+    "cc"
+   ],
+   "te1": "emxleo2eltik13",
+   "te2": "emxleokil2pqdn",
+   "tnote": "500",
+   "ty1": 1202,
+   "ty2": 1000,
+   "id": "d2"
+  },
+  {
+   "aliases": [],
+   "body": "表面溫和有禮，對組織的命令從不質疑。",
+   "cat": "person",
+   "fields": [],
+   "first": "第 4 章",
+   "img": "",
+   "imgData": "",
+   "name": "葉臨川",
+   "rels": [
+    {
+     "label": "所屬組織",
+     "to": "d7"
+    }
+   ],
+   "sex": "",
+   "summary": "白鷺會的年輕執事，奉命追查沈青嵐。",
+   "te1": "emxleo2eltik13",
+   "te2": "emxleokil2pqdn",
+   "tnote": "",
+   "ty1": 1000,
+   "ty2": 500,
+   "id": "d3"
+  },
+  {
+   "aliases": [],
+   "body": "",
+   "cat": "place",
+   "fields": [
+    [
+     "人口",
+     "約三萬"
+    ]
+   ],
+   "first": "第 1 章",
+   "name": "霧港",
+   "rels": [
+    {
+     "label": "所屬國家",
+     "to": "d5"
+    }
+   ],
+   "summary": "終年起霧的港口城市，瀾國最南端。",
+   "id": "d4"
+  },
+  {
+   "aliases": [],
+   "body": "",
+   "cat": "nation",
+   "fields": [
+    [
+     "首都",
+     "滄城"
+    ]
+   ],
+   "first": "第 2 章",
+   "name": "瀾國",
+   "rels": [],
+   "summary": "沿海的王國，以造船與鍛造聞名。",
+   "id": "d5"
+  },
+  {
+   "aliases": [],
+   "body": "",
+   "cat": "race",
+   "fields": [],
+   "first": "第 3 章",
+   "name": "潮民",
+   "rels": [],
+   "summary": "居住在海霧裡的古老種族，眼睛能穿透霧氣。",
+   "id": "d6"
+  },
+  {
+   "aliases": [],
+   "body": "",
+   "cat": "org",
+   "fields": [],
+   "first": "第 4 章",
+   "name": "白鷺會",
+   "rels": [
+    {
+     "label": "效忠",
+     "to": "d5"
+    }
+   ],
+   "summary": "效忠王室的秘密組織，專門搜尋潮民後裔。",
+   "id": "d7"
+  },
+  {
+   "aliases": [],
+   "body": "",
+   "cat": "event",
+   "fields": [],
+   "first": "",
+   "img": "",
+   "imgData": "",
+   "name": "打架",
+   "rels": [],
+   "sex": "",
+   "summary": "",
+   "te1": "emxleo2eltik13",
+   "te2": "emxleokil2pqdn",
+   "tnote": "",
+   "ty1": 1200,
+   "ty2": 600,
+   "id": "mxlf0yg50ez92"
+  }
+ ],
+ "maps": [
+  {
+   "h": 600,
+   "img": "28ee6d79d87cae95f5500ecf7ac31538",
+   "imgData": "",
+   "name": "0",
+   "pins": [
+    {
+     "entry": "d4",
+     "id": "mxldi54nav4br",
+     "x": 0.14886160714285715,
+     "y": 0.18613095238095237
+    }
+   ],
+   "w": 800,
+   "id": "mxldhqhq7ik9v"
+  }
+ ]
+}
